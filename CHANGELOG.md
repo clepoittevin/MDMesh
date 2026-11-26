@@ -18,6 +18,10 @@ Upgrading
   `./setup.sh --update` stops until you have ([UPGRADING.md](docs/UPGRADING.md#postgresql-18)).
 
 New
+- Console in French. Settings → Appearance → Language picks Browser, English or Français; a browser set to French
+  gets it at once. Dates, times, sizes and numbers follow the language. The seeded roles (the upstream project's
+  Russian names, or the installers' English ones) and the seeded configurations show in the console's language; the
+  database keeps their names.
 - A device's command history says who sent each command: a person, Support, or the server on its own. Users with the
   settings permission see the login, and the account it was sent as. Commands from before 0.7.0 say *sender not
   recorded*. Enrollment codes record who made them too. Factory resets from the legacy launcher stay in the audit log
